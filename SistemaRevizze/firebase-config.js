@@ -5,12 +5,13 @@ import "firebase/auth"
 
 // Configuração do Firebase
 const firebaseConfig = {
-  apiKey: "AIzaSyBxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-  authDomain: "revizze-car.firebaseapp.com",
-  projectId: "revizze-car",
-  storageBucket: "revizze-car.appspot.com",
-  messagingSenderId: "xxxxxxxxxxxx",
-  appId: "1:xxxxxxxxxxxx:web:xxxxxxxxxxxxxxxx",
+   apiKey: "AIzaSyCRGw13JJT431TCjGYrQRExMq0yVYw9TDI",
+  authDomain: "sistemarevizze.firebaseapp.com",
+  projectId: "sistemarevizze",
+  storageBucket: "sistemarevizze.firebasestorage.app",
+  messagingSenderId: "446538499221",
+  appId: "1:446538499221:web:1fd4de73e95dc3b5ad479c",
+  measurementId: "G-2SBC7E4CKN"
 }
 
 // Inicializar Firebase
